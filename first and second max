@@ -1,0 +1,26 @@
+#include<stdio.h>
+int r,c;
+void findmax(int fsmax[],int row,int[][c] dp){
+    int fmax=dp[row][0],smax=-1;
+    for(int col=1;col<c;col++){
+        
+    }
+
+}
+int main(){
+    scanf("%d,%d",&r,&c);
+    int arr[r][c],dp[r][c];
+    for(int row=0;row<r;row++){
+        for(int col=0;col<c;col++){
+            scanf("%d",&arr[row][col]);
+            if(r==0) dp[row][col]=arr[row][col];
+        }
+    }
+    int fsmax[2];
+    for(int i=1;i<r;i++){
+        findmax(fsmax,i-1,c,dp);
+        for(int col=0;col<c;col++){
+            dp[row][col]=arr[row]
+        }
+    }
+}
